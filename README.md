@@ -1,5 +1,5 @@
 
-**[Read the one-page summary of this project](PUBLIC-REPORT.md)**
+**[Read the summary of this project](PUBLIC-REPORT.md)**
 
 ## Main Findings (Narrative Analysis)
 
