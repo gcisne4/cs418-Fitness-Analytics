@@ -1,3 +1,6 @@
+
+**[Read the one-page summary of this project](PUBLIC-REPORT.md)**
+
 ## Main Findings (Narrative Analysis)
 
 Our question is: how does movement differ on weekends and weekdays, and for whom? Finding 1 answers whether people move more or less on weekends than on weekdays. Finding 2 answers whether that weekend change in awake time differs by age. Finding 3 answers whether weekend movement differs by sex and household income. We cannot say why any of these differences exist, because the data has nothing on jobs, school or caregiving, and we may look into the reasons later with additional datasets.
